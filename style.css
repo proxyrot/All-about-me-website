@@ -1,0 +1,45 @@
+body {
+    background-image: url(anotherpolkadots.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    height: 100vh;
+    
+}
+h1{
+    color:#f0a1bd;
+    font-family: fantasy;
+    font-size: 60px;
+}
+h2{
+    color: #f3a4c0;
+}
+p{
+    color:#e283a4;
+}
+a{
+    color:#f3b5d1;
+}
+
+div{
+    width: 1000%;
+    height: 1000%;
+    top: 0px;
+    left: 0px;
+    background-color: white ;
+    position: absolute;
+    z-index: 10;
+    animation-name: animation1;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
+
+}
+
+@keyframes animation1 {
+    0% {opacity: 1.0;}
+    25%{opacity: 0.75;}
+    50%{opacity: 0.50;}
+    75%{opacity: 0.25;}
+    100%{opacity: 0.0;}
+
+}
